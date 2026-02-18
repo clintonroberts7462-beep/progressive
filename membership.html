@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Membership - Company</title>
+
+<style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    background:#f4f6f9;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    background:#0a3d62;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#fbc531;
+}
+
+/* ===== CONTAINER ===== */
+.container{
+    width:90%;
+    max-width:900px;
+    margin:auto;
+    margin-top:30px;
+}
+
+/* ===== CARD ===== */
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#0a3d62;
+}
+
+/* ===== FORM ===== */
+input, button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border-radius:5px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+button{
+    background:#0a3d62;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0652DD;
+}
+
+/* ===== PAYMENT INFO ===== */
+.payment-box{
+    background:#eaf7ea;
+    padding:15px;
+    margin-top:15px;
+    border-left:5px solid green;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0a3d62;
+    color:white;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="membership.html">Membership</a>
+    <a href="investment.html">Invest</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+    <!-- ===== REGISTRATION SECTION ===== -->
+    <div class="card">
+        <h2>New Member Registration</h2>
+        <p>
+            Registration fee is <strong>Ksh 300</strong>.  
+            This applies only to new members.
+        </p>
+
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="07XXXXXXXX" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="example@email.com" required>
+
+            <label>Place of Residence</label>
+            <input type="text" placeholder="Town / Area" required>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <div class="payment-box">
+            <strong>Payment Instructions:</strong><br>
+            1. Open M-Pesa on your phone<br>
+            2. Go to Lipa na M-Pesa<br>
+            3. Pay Registration Fee: <b>Ksh 300</b><br>
+            4. Use your phone number as account reference
+        </div>
+    </div>
+
+    <!-- ===== INVESTMENT SECTION ===== -->
+    <div class="card">
+        <h2>Member Investment</h2>
+        <p>
+            Investment contribution applies only to registered members.
+            Monthly investment amount is <strong>Ksh 500</strong>.
+        </p>
+
+        <form>
+            <label>Registered Phone Number</label>
+            <input type="tel" placeholder="07XXXXXXXX" required>
+
+            <button type="submit">Submit Investment</button>
+        </form>
+
+        <div class="payment-box">
+            <strong>Payment Instructions:</strong><br>
+            1. Open M-Pesa<br>
+            2. Select Send Money or Paybill<br>
+            3. Enter Amount: <b>Ksh 500</b><br>
+            4. Confirm payment using your registered number
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Company Membership System | All Rights Reserved
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Kentan Youth Investment Company</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>progressive Youth Investment Company</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="investments.html">Investments</a>
+        <a href="membership.html">Membership</a>
+        <a href="reports.html">Reports</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="contact-section">
+        <h2>Contact Us</h2>
+        <p>If you would like to join or learn more about our investments, reach out to us using the details below.</p>
+
+        <h3>📞 Contact Information</h3>
+        <p><strong>WhatsApp:</strong> 0759336976</p>
+        <p><strong>Email:</strong> clintonroberts7462@gmail.com</p>
+
+        <hr>
+
+        <h3>Send Us a Message</h3>
+
+        <form id="contactForm">
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email Address:</label>
+            <input type="email" name="email" required>
+
+            <label>Subject:</label>
+            <input type="text" name="subject" required>
+
+            <label>Message:</label>
+            <textarea name="message" rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 progressive Youth Investment Company | All Rights Reserved</p>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Thank you for contacting progressive Youth Investment Company. We will respond shortly.");
+});
+</script>
+
+</body>
+</html>
